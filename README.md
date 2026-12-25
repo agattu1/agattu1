@@ -87,11 +87,11 @@
 <h3 align="left">Latest YouTube Videos: </h3>
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![December 21, 2026](https://ytcards.demolab.com/?id=6T8346yx-vQ&title=December+21%2C+2026&lang=en&timestamp=1797883154&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13 "December 21, 2026")](https://www.youtube.com/watch?v=6T8346yx-vQ)
+[![December 21, 2026](https://ytcards.demolab.com/?id=6T8346yx-vQ&title=December+21%2C+2026&lang=en&timestamp=1797883154&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13 "December 21, 2026")](https://www.youtube.com/shorts/6T8346yx-vQ)
 [![Mount Carmel Clipz](https://ytcards.demolab.com/?id=7cNPiaEFLMM&title=Mount+Carmel+Clipz&lang=en&timestamp=1797872739&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=104 "Mount Carmel Clipz")](https://www.youtube.com/watch?v=7cNPiaEFLMM)
 [![Bunny On the Moon](https://ytcards.demolab.com/?id=9rtU-J0yVAM&title=Bunny+On+the+Moon&lang=en&timestamp=1745621850&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=89 "Bunny On the Moon")](https://www.youtube.com/watch?v=9rtU-J0yVAM)
-[![🍋‍🟩🚲](https://ytcards.demolab.com/?id=GXyYUqYspQ8&title=%F0%9F%8D%8B%E2%80%8D%F0%9F%9F%A9%F0%9F%9A%B2&lang=en&timestamp=1725204756&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13 "🍋‍🟩🚲")](https://www.youtube.com/watch?v=GXyYUqYspQ8)
-[![#sunsetMixer](https://ytcards.demolab.com/?id=W4xcaoPsEjk&title=%23sunsetMixer&lang=en&timestamp=1721079686&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=17 "#sunsetMixer")](https://www.youtube.com/watch?v=W4xcaoPsEjk)
+[![🍋‍🟩🚲](https://ytcards.demolab.com/?id=GXyYUqYspQ8&title=%F0%9F%8D%8B%E2%80%8D%F0%9F%9F%A9%F0%9F%9A%B2&lang=en&timestamp=1725204756&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13 "🍋‍🟩🚲")](https://www.youtube.com/shorts/GXyYUqYspQ8)
+[![#sunsetMixer](https://ytcards.demolab.com/?id=W4xcaoPsEjk&title=%23sunsetMixer&lang=en&timestamp=1721079686&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=17 "#sunsetMixer")](https://www.youtube.com/shorts/W4xcaoPsEjk)
 [![Workday Lapse](https://ytcards.demolab.com/?id=N6QaZbheCEo&title=Workday+Lapse&lang=en&timestamp=1720224482&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=60 "Workday Lapse")](https://www.youtube.com/watch?v=N6QaZbheCEo)
 <!-- END YOUTUBE-CARDS -->
 
